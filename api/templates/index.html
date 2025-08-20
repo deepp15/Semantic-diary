@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Semantic Video Diary</title>
+</head>
+<body>
+    <h1>Semantic Video Diary</h1>
+    <form method="POST">
+        <textarea name="entry" rows="4" cols="50" placeholder="Write your diary entry...">{{ entry }}</textarea><br>
+        <button type="submit" name="add_entry">Add Entry</button>
+    </form>
+    <hr>
+    <form method="POST">
+        <input type="text" name="query" value="{{ query }}" placeholder="Search your memories..." style="width:300px;">
+        <button type="submit" name="search">Search</button>
+    </form>
+    <ul>
+        {% for r in results %}
+            <li>{{ r }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>

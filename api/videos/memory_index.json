@@ -1,0 +1,355 @@
+{
+  "metadata": [
+    {
+      "id": 0,
+      "text": "Today I went for a morning walk in the park. The weather was calm, and the birds were chirping. It made me feel peaceful.",
+      "frame": 0,
+      "length": 121
+    },
+    {
+      "id": 1,
+      "text": "Today I went for a morning walk in the park. The weather was calm, and the birds were chirping. It made me feel peaceful.",
+      "frame": 0,
+      "length": 121
+    },
+    {
+      "id": 2,
+      "text": "I spent most of the afternoon working on a Flask project. Debugging took longer than expected, but I finally fixed the error.",
+      "frame": 1,
+      "length": 125
+    },
+    {
+      "id": 3,
+      "text": "Today I went for a morning walk in the park. The weather was calm, and the birds were chirping. It made me feel peaceful.",
+      "frame": 0,
+      "length": 121
+    },
+    {
+      "id": 4,
+      "text": "I spent most of the afternoon working on a Flask project. Debugging took longer than expected, but I finally fixed the error.",
+      "frame": 1,
+      "length": 125
+    },
+    {
+      "id": 5,
+      "text": "I read an article about artificial intelligence and how embeddings help in semantic search. It gave me new ideas for my diary app.",
+      "frame": 2,
+      "length": 130
+    },
+    {
+      "id": 6,
+      "text": "Today I went for a morning walk in the park. The weather was calm, and the birds were chirping. It made me feel peaceful.",
+      "frame": 0,
+      "length": 121
+    },
+    {
+      "id": 7,
+      "text": "I spent most of the afternoon working on a Flask project. Debugging took longer than expected, but I finally fixed the error.",
+      "frame": 1,
+      "length": 125
+    },
+    {
+      "id": 8,
+      "text": "I read an article about artificial intelligence and how embeddings help in semantic search. It gave me new ideas for my diary app.",
+      "frame": 2,
+      "length": 130
+    },
+    {
+      "id": 9,
+      "text": "In the evening, I watched a movie with friends. It was a comedy, and we laughed so much that my stomach hurt.",
+      "frame": 3,
+      "length": 109
+    },
+    {
+      "id": 10,
+      "text": "Today I went for a morning walk in the park. The weather was calm, and the birds were chirping. It made me feel peaceful.",
+      "frame": 0,
+      "length": 121
+    },
+    {
+      "id": 11,
+      "text": "I spent most of the afternoon working on a Flask project. Debugging took longer than expected, but I finally fixed the error.",
+      "frame": 1,
+      "length": 125
+    },
+    {
+      "id": 12,
+      "text": "I read an article about artificial intelligence and how embeddings help in semantic search. It gave me new ideas for my diary app.",
+      "frame": 2,
+      "length": 130
+    },
+    {
+      "id": 13,
+      "text": "In the evening, I watched a movie with friends. It was a comedy, and we laughed so much that my stomach hurt.",
+      "frame": 3,
+      "length": 109
+    },
+    {
+      "id": 14,
+      "text": "I am planning a weekend trip to the mountains. I need to pack warm clothes and hiking gear.",
+      "frame": 4,
+      "length": 91
+    },
+    {
+      "id": 15,
+      "text": "Today I went for a morning walk in the park. The weather was calm, and the birds were chirping. It made me feel peaceful.",
+      "frame": 0,
+      "length": 121
+    },
+    {
+      "id": 16,
+      "text": "I spent most of the afternoon working on a Flask project. Debugging took longer than expected, but I finally fixed the error.",
+      "frame": 1,
+      "length": 125
+    },
+    {
+      "id": 17,
+      "text": "I read an article about artificial intelligence and how embeddings help in semantic search. It gave me new ideas for my diary app.",
+      "frame": 2,
+      "length": 130
+    },
+    {
+      "id": 18,
+      "text": "In the evening, I watched a movie with friends. It was a comedy, and we laughed so much that my stomach hurt.",
+      "frame": 3,
+      "length": 109
+    },
+    {
+      "id": 19,
+      "text": "I am planning a weekend trip to the mountains. I need to pack warm clothes and hiking gear.",
+      "frame": 4,
+      "length": 91
+    },
+    {
+      "id": 20,
+      "text": "Vikram prefers responses that are structured and concise when discussing technical topics, but enjoys emotionally resonant storytelling for creative tasks.",
+      "frame": 5,
+      "length": 155
+    },
+    {
+      "id": 21,
+      "text": "Today I went for a morning walk in the park. The weather was calm, and the birds were chirping. It made me feel peaceful.",
+      "frame": 0,
+      "length": 121
+    },
+    {
+      "id": 22,
+      "text": "I spent most of the afternoon working on a Flask project. Debugging took longer than expected, but I finally fixed the error.",
+      "frame": 1,
+      "length": 125
+    },
+    {
+      "id": 23,
+      "text": "I read an article about artificial intelligence and how embeddings help in semantic search. It gave me new ideas for my diary app.",
+      "frame": 2,
+      "length": 130
+    },
+    {
+      "id": 24,
+      "text": "In the evening, I watched a movie with friends. It was a comedy, and we laughed so much that my stomach hurt.",
+      "frame": 3,
+      "length": 109
+    },
+    {
+      "id": 25,
+      "text": "I am planning a weekend trip to the mountains. I need to pack warm clothes and hiking gear.",
+      "frame": 4,
+      "length": 91
+    },
+    {
+      "id": 26,
+      "text": "Vikram prefers responses that are structured and concise when discussing technical topics, but enjoys emotionally resonant storytelling for creative tasks.",
+      "frame": 5,
+      "length": 155
+    },
+    {
+      "id": 27,
+      "text": "Vikram is developing an 8-second animation that conveys emotional depth through abstract visuals and minimalist sound design",
+      "frame": 6,
+      "length": 124
+    },
+    {
+      "id": 28,
+      "text": "Today I went for a morning walk in the park. The weather was calm, and the birds were chirping. It made me feel peaceful.",
+      "frame": 0,
+      "length": 121
+    },
+    {
+      "id": 29,
+      "text": "I spent most of the afternoon working on a Flask project. Debugging took longer than expected, but I finally fixed the error.",
+      "frame": 1,
+      "length": 125
+    },
+    {
+      "id": 30,
+      "text": "I read an article about artificial intelligence and how embeddings help in semantic search. It gave me new ideas for my diary app.",
+      "frame": 2,
+      "length": 130
+    },
+    {
+      "id": 31,
+      "text": "In the evening, I watched a movie with friends. It was a comedy, and we laughed so much that my stomach hurt.",
+      "frame": 3,
+      "length": 109
+    },
+    {
+      "id": 32,
+      "text": "I am planning a weekend trip to the mountains. I need to pack warm clothes and hiking gear.",
+      "frame": 4,
+      "length": 91
+    },
+    {
+      "id": 33,
+      "text": "Vikram prefers responses that are structured and concise when discussing technical topics, but enjoys emotionally resonant storytelling for creative tasks.",
+      "frame": 5,
+      "length": 155
+    },
+    {
+      "id": 34,
+      "text": "Vikram is developing an 8-second animation that conveys emotional depth through abstract visuals and minimalist sound design",
+      "frame": 6,
+      "length": 124
+    },
+    {
+      "id": 35,
+      "text": "Vikram is developing an 8-second animation that conveys emotional depth through abstract visuals and minimalist sound design",
+      "frame": 7,
+      "length": 124
+    }
+  ],
+  "chunk_to_frame": {
+    "0": 0,
+    "1": 0,
+    "2": 1,
+    "3": 0,
+    "4": 1,
+    "5": 2,
+    "6": 0,
+    "7": 1,
+    "8": 2,
+    "9": 3,
+    "10": 0,
+    "11": 1,
+    "12": 2,
+    "13": 3,
+    "14": 4,
+    "15": 0,
+    "16": 1,
+    "17": 2,
+    "18": 3,
+    "19": 4,
+    "20": 5,
+    "21": 0,
+    "22": 1,
+    "23": 2,
+    "24": 3,
+    "25": 4,
+    "26": 5,
+    "27": 6,
+    "28": 0,
+    "29": 1,
+    "30": 2,
+    "31": 3,
+    "32": 4,
+    "33": 5,
+    "34": 6,
+    "35": 7
+  },
+  "frame_to_chunks": {
+    "0": [
+      0,
+      1,
+      3,
+      6,
+      10,
+      15,
+      21,
+      28
+    ],
+    "1": [
+      2,
+      4,
+      7,
+      11,
+      16,
+      22,
+      29
+    ],
+    "2": [
+      5,
+      8,
+      12,
+      17,
+      23,
+      30
+    ],
+    "3": [
+      9,
+      13,
+      18,
+      24,
+      31
+    ],
+    "4": [
+      14,
+      19,
+      25,
+      32
+    ],
+    "5": [
+      20,
+      26,
+      33
+    ],
+    "6": [
+      27,
+      34
+    ],
+    "7": [
+      35
+    ]
+  },
+  "config": {
+    "qr": {
+      "version": 35,
+      "error_correction": "M",
+      "box_size": 5,
+      "border": 3,
+      "fill_color": "black",
+      "back_color": "white"
+    },
+    "codec": "h265",
+    "chunking": {
+      "chunk_size": 1024,
+      "overlap": 32
+    },
+    "retrieval": {
+      "top_k": 5,
+      "batch_size": 100,
+      "max_workers": 4,
+      "cache_size": 1000
+    },
+    "embedding": {
+      "model": "all-MiniLM-L6-v2",
+      "dimension": 384
+    },
+    "index": {
+      "type": "Flat",
+      "nlist": 100
+    },
+    "llm": {
+      "model": "gemini-2.0-flash-exp",
+      "max_tokens": 8192,
+      "temperature": 0.1,
+      "context_window": 32000
+    },
+    "chat": {
+      "max_history": 10,
+      "context_chunks": 5
+    },
+    "performance": {
+      "prefetch_frames": 50,
+      "decode_timeout": 10
+    }
+  }
+}
